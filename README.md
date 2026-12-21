@@ -1,30 +1,44 @@
-# Mapa de Carreira - Paulo Henrique Queiroz Vieira
+# Mapa de Carreira
 
-Página de portfólio e trajetória profissional orientada por dados, com conteúdo carregado dinamicamente a partir de um arquivo JSON.
+Página de portfólio e planejamento profissional orientada por dados, com conteúdo carregado dinamicamente de um arquivo JSON. O objetivo técnico é separar conteúdo, apresentação e comportamento para facilitar a manutenção.
 
-## Sobre o projeto
+## Tecnologias e arquitetura
 
-O Mapa de Carreira é uma página web estática que exibe de forma visual e organizada a minha jornada profissional — incluindo etapas de carreira, habilidades técnicas, soft skills e idiomas.
+- **HTML:** marcação e estrutura da página.
+- **CSS e Bootstrap:** apresentação e temas visuais.
+- **JavaScript:** carregamento assíncrono via `fetch` e renderização dos dados.
+- **JSON:** fonte editável de informações sobre trajetória, habilidades e idiomas.
 
-A arquitetura segue uma separação clara de responsabilidades:
-* **HTML** — estrutura e marcação semântica da página
-* **JSON** (`assets/data/carreira.json`) — fonte de dados editável com meus textos, listas e configurações
-* **JavaScript** (`assets/js/carreira-json.js`) — lê o JSON via `fetch` e injeta os dados nos elementos da página
+## Executar localmente
 
-Essa abordagem permite atualizar todo o meu conteúdo sem alterar o HTML, tornando a manutenção simples e acessível.
+Como a página carrega JSON por HTTP, utilize um servidor local em vez de abrir diretamente o arquivo HTML. Na pasta do repositório, uma opção com Python 3 instalado é:
 
-## 📁 Estrutura de arquivos
+```bash
+python -m http.server 8000
+```
+
+Acesse `http://localhost:8000`. Também é possível utilizar uma extensão de servidor local no VS Code.
+
+## Estrutura
 
 ```text
 mapa-de-carreira/
-├── index.html                  # Estrutura principal da página
-├── README.md                   # Documentação do projeto
+├── index.html
+├── README.md
+├── curriculo.pdf
 └── assets/
     ├── data/
-    │   └── carreira.json       # Meus dados editáveis (perfil, carreira, skills, idiomas)
+    │   └── carreira.json
     ├── js/
-    │   └── carreira-json.js    # Script que carrega e renderiza os dados
+    │   └── carreira-json.js
     ├── css/
-    │   └── bootstrap-*.css     # Temas visuais disponíveis
+    │   └── bootstrap-*.css
     └── images/
-        └── profile.png.jpeg    # Minha foto de perfil
+        └── profile.png.jpeg
+```
+
+## Manutenção
+
+Atualize `assets/data/carreira.json` para adequar os textos ao planejamento de carreira. O conteúdo representa uma trajetória planejada e deve ser mantido consistente com a experiência profissional e acadêmica efetivamente concluída.
+
+Revise os dados de contato e o currículo antes de distribuir ou reutilizar o projeto. Esta revisão documenta a estrutura técnica; não altera os dados do perfil nem valida o conteúdo do PDF.
