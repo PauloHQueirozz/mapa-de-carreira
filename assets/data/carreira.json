@@ -100,20 +100,20 @@
   ],
   "education": [
     {
-      "meta": "Em andamento",
+      "meta": "Em andamento · desde abril de 2026",
       "title": "Análise e Desenvolvimento de Sistemas — Uniube",
       "description": "Formação de nível superior com foco em desenvolvimento de sistemas, programação, interfaces e fundamentos de tecnologia."
     },
     {
-      "meta": "Concluído em 2026",
+      "meta": "Concluído · 03/02/2026 a 08/07/2026",
       "title": "ProProfissão — Instituto PROA",
       "description": "Formação profissional em desenvolvimento de sistemas, metodologias ágeis e trabalho em equipe. Participação no projeto integrador Aroê e na Sprint Turbo."
     }
   ],
   "roadmap": [
     {
-      "title": "Graduação em Ciência da Computação",
-      "description": "Planejamento para iniciar em 2027, sujeito à confirmação de matrícula."
+      "title": "Ciência da Computação — Cruzeiro do Sul",
+      "description": "Início planejado para fevereiro de 2027, sujeito à confirmação da matrícula."
     },
     {
       "title": "Cloud, infraestrutura e dados",
@@ -166,5 +166,8 @@
     "Aprendizado contínuo",
     "Resolução de problemas",
     "Metodologias ágeis"
+  ],
+  "languages": [
+    "Inglês — intermediário"
   ]
 }

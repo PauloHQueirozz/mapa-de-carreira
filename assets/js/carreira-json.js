@@ -75,6 +75,7 @@ function render(data) {
   byId("roadmap").replaceChildren(...data.roadmap.map(roadmapEntry));
   byId("skill-groups").replaceChildren(...data.skillGroups.map(skillGroup));
   byId("other-skills").replaceChildren(...data.otherSkills.map(value => node("li", "", value)));
+  byId("language-list").replaceChildren(...(data.languages || []).map(value => node("li", "", value)));
   const contacts = data.profile.contacts.map((contact, index) => externalLink(contact.name, contact.url, index === 0 ? "button primary" : "button secondary")).filter(Boolean);
   if (contacts.length) byId("contact-list").replaceChildren(...contacts);
 }
