@@ -88,12 +88,12 @@
   ],
   "experience": [
     {
-      "meta": "Experiência atual",
+      "meta": "Vínculo atual · programa iniciado em 29/09/2025",
       "title": "Jovem Aprendiz — Excellence Comercial",
       "description": "Apoio à equipe de comércio exterior no cadastro e conferência de informações de produtos, controle de planilhas, organização de documentos e acompanhamento de divergências."
     },
     {
-      "meta": "Experiência anterior",
+      "meta": "Contrato assinado em 09/10/2024 · rescisão assinada em 08/08/2025",
       "title": "Jovem Aprendiz — Atlas Copco",
       "description": "Apoio a rotinas administrativas da área de SHEQ, organização de documentos, acompanhamento de prazos e manutenção de controles em planilhas e sistemas internos."
     }
@@ -108,12 +108,17 @@
       "meta": "Concluído · 03/02/2026 a 08/07/2026",
       "title": "ProProfissão — Instituto PROA",
       "description": "Formação profissional em desenvolvimento de sistemas, metodologias ágeis e trabalho em equipe. Participação no projeto integrador Aroê e na Sprint Turbo."
+    },
+    {
+      "meta": "Início em 10/11/2025 · badge obtido em 27/02/2026",
+      "title": "AWS re/Start + IA — Escola da Nuvem",
+      "description": "Formação em fundamentos de cloud, Linux, redes, segurança e serviços AWS. Badge AWS re/Start Graduate obtido em 27/02/2026; não equivale à certificação AWS Cloud Practitioner."
     }
   ],
   "roadmap": [
     {
       "title": "Ciência da Computação — Cruzeiro do Sul",
-      "description": "Início planejado para fevereiro de 2027, sujeito à confirmação da matrícula."
+      "description": "Início das aulas previsto para 22/02/2027."
     },
     {
       "title": "Cloud, infraestrutura e dados",
