@@ -1,79 +1,90 @@
-document.addEventListener("DOMContentLoaded", () => {
-    fetch("assets/data/carreira.json")
-        .then(response => response.json())
-        .then(data => {
-            // Injeta os dados do perfil
-            document.getElementById("profile-name").innerText = data.profile.name;
-            document.getElementById("profile-headline").innerText = data.profile.headline;
-            document.getElementById("profile-summary").innerText = data.profile.summary;
-            
-            // Botão do currículo
-            const cvButton = document.getElementById("cv-link");
-            if (cvButton && data.profile.cvLink) {
-                cvButton.href = data.profile.cvLink;
-            }
+"use strict";
 
-            // Injeta os contatos exibindo o endereço de e-mail real para clique ou cópia
-            const contactList = document.getElementById("contact-list");
-            contactList.innerHTML = ""; 
-            data.profile.contacts.forEach(c => {
-                if (c.type.toLowerCase() === "e-mail" || c.type.toLowerCase() === "email") {
-                    // Exibe o e-mail real direto na tela para a pessoa poder ler, copiar ou clicar
-                    contactList.innerHTML += `<li><strong class="text-white">E-mail:</strong> <a href="${c.url}">contatopaulohqueiroz@gmail.com</a></li>`;
-                } else {
-                    contactList.innerHTML += `<li><a href="${c.url}" target="_blank">${c.type}</a></li>`;
-                }
-            });
-
-            // Linha do tempo (Mapa de Carreira)
-            const timeline = document.getElementById("career-timeline");
-            timeline.innerHTML = "";
-            data.careerSteps.forEach(step => {
-                const softSkillsHtml = step.softSkills.map(s => `<li>${s}</li>`).join("");
-                const roadmapHtml = step.roadmap.map(r => `<span class="badge-roadmap me-1 d-inline-block mb-1">${r}</span>`).join("");
-                
-                timeline.innerHTML += `
-                    <div class="mb-5 position-relative ps-3">
-                        <div class="position-absolute rounded-circle" style="width:12px; height:12px; left:-22px; top:6px; background-color:#121212; border:2px solid #6d28d9;"></div>
-                        <h3 class="h5 fw-bold text-white mb-2">${step.title}</h3>
-                        <p class="mb-2" style="font-size:0.95rem; text-align: justify; color: #cbd5e1;">${step.description}</p>
-                        <p class="mb-1 text-white-50 small"><strong>Soft skills exigidas para essa etapa</strong></p>
-                        <ul class="mb-3" style="color: #94a3b8;">${softSkillsHtml}</ul>
-                        <p class="mb-2 text-white-50 small"><strong>Roadmap de aprendizado</strong></p>
-                        <div class="mb-2">${roadmapHtml}</div>
-                    </div>`;
-            });
-
-            // Barras de progresso das Skills
-            const skillGroups = document.getElementById("skill-groups");
-            skillGroups.innerHTML = "";
-            data.skillGroups.forEach(g => {
-                let skillsHtml = `<h3 class="h6 fw-bold mt-4 mb-2" style="color: #a78bfa;">${g.category}</h3>`;
-                g.skills.forEach(s => {
-                    skillsHtml += `
-                        <div class="mb-2">
-                            <div class="mb-1 small" style="color: #f1f5f9; font-weight: 500;">${s.name}</div>
-                            <div class="progress" style="height: 8px; border-radius: 4px; background-color: #334155;">
-                                <div class="progress-bar" role="progressbar" style="width: ${s.level}%; background-color: #6d28d9;"></div>
-                            </div>
-                        </div>`;
-                });
-                skillGroups.innerHTML += skillsHtml;
-            });
-
-            // Outras competências
-            const otherSkills = document.getElementById("other-skills");
-            otherSkills.innerHTML = "";
-            data.otherSkills.forEach(skill => {
-                otherSkills.innerHTML += `<li class="list-inline-item"><span class="badge bg-dark border border-secondary text-light mb-1 px-2 py-1" style="font-size:0.8rem;">${skill}</span></li>`;
-            });
-
-            // Idiomas
-            const langList = document.getElementById("language-list");
-            langList.innerHTML = "";
-            data.languages.forEach(l => {
-                langList.innerHTML += `<li class="mb-2 text-white" style="font-size:0.95rem;">${l.name} <span style="color: #94a3b8;">(${l.level})</span></li>`;
-            });
-        })
-        .catch(error => console.error("Erro ao processar mapeamento:", error));
+const byId = id => document.getElementById(id);
+const node = (tag, className, text) => {
+  const element = document.createElement(tag);
+  if (className) element.className = className;
+  if (typeof text === "string") element.textContent = text;
+  return element;
+};
+const safeLink = value => {
+  try {
+    const url = new URL(value);
+    return url.protocol === "https:" && !url.username && !url.password ? url.href : null;
+  } catch {
+    return null;
+  }
+};
+function externalLink(label, url, className) {
+  const address = safeLink(url);
+  if (!address) return null;
+  const link = node("a", className, label);
+  link.href = address;
+  link.target = "_blank";
+  link.rel = "noopener noreferrer";
+  const arrow = node("span", "", " ↗");
+  arrow.setAttribute("aria-hidden", "true");
+  link.append(arrow);
+  return link;
+}
+function tags(items, className = "tags") {
+  const list = node("ul", className);
+  for (const item of items) list.append(node("li", "", item));
+  return list;
+}
+function showProject(project) {
+  const card = node("article", "project");
+  const top = node("div", "project-top");
+  top.append(node("span", "project-category", project.category), node("span", "project-status", project.status));
+  card.append(top, node("h3", "", project.title), node("p", "project-description", project.description), tags(project.technologies));
+  const link = externalLink("Ver repositório", project.url, "text-link project-link");
+  if (link) {
+    link.setAttribute("aria-label", "Ver repositório de " + project.title);
+    card.append(link);
+  }
+  return card;
+}
+function timelineEntry(item) {
+  const entry = node("article", "timeline-item");
+  entry.append(node("p", "entry-meta", item.meta), node("h4", "", item.title), node("p", "entry-desc", item.description));
+  return entry;
+}
+function roadmapEntry(item) {
+  const entry = node("div", "roadmap-item");
+  entry.append(node("strong", "", item.title), node("p", "", item.description));
+  return entry;
+}
+function skillGroup(group) {
+  const card = node("article", "skill-card");
+  card.append(node("h3", "", group.category), node("p", "", group.description), tags(group.skills));
+  return card;
+}
+function render(data) {
+  byId("profile-headline").textContent = data.profile.headline;
+  byId("profile-summary").textContent = data.profile.summary;
+  if (data.profile.name) {
+    const words = data.profile.name.split(" ");
+    const last = words.pop();
+    const heading = byId("profile-name");
+    heading.replaceChildren(document.createTextNode(words.join(" ")), document.createElement("br"), document.createTextNode(last), node("span", "", "."));
+  }
+  byId("interest-list").replaceChildren(...data.profile.interests.map(value => node("li", "", value)));
+  byId("project-grid").replaceChildren(...data.projects.map(showProject));
+  byId("experience-list").replaceChildren(...data.experience.map(timelineEntry));
+  byId("education-list").replaceChildren(...data.education.map(timelineEntry));
+  byId("roadmap").replaceChildren(...data.roadmap.map(roadmapEntry));
+  byId("skill-groups").replaceChildren(...data.skillGroups.map(skillGroup));
+  byId("other-skills").replaceChildren(...data.otherSkills.map(value => node("li", "", value)));
+  const contacts = data.profile.contacts.map((contact, index) => externalLink(contact.name, contact.url, index === 0 ? "button primary" : "button secondary")).filter(Boolean);
+  if (contacts.length) byId("contact-list").replaceChildren(...contacts);
+}
+document.addEventListener("DOMContentLoaded", async () => {
+  try {
+    const response = await fetch("assets/data/carreira.json");
+    if (!response.ok) throw new Error("Não foi possível carregar o arquivo de dados.");
+    render(await response.json());
+  } catch (error) {
+    byId("data-error").hidden = false;
+    console.error("Erro ao carregar o portfólio:", error);
+  }
 });

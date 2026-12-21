@@ -1,17 +1,16 @@
-# Mapa de Carreira
+# Paulo Queiroz — Portfólio profissional
 
-Página de portfólio e planejamento profissional orientada por dados, com conteúdo carregado dinamicamente de um arquivo JSON. O objetivo técnico é separar conteúdo, apresentação e comportamento para facilitar a manutenção.
+Portfólio pessoal que apresenta minha trajetória acadêmica e profissional, áreas de interesse, tecnologias em estudo e projetos selecionados.
 
-## Tecnologias e arquitetura
+## Tecnologias
 
-- **HTML:** marcação e estrutura da página.
-- **CSS e Bootstrap:** apresentação e temas visuais.
-- **JavaScript:** carregamento assíncrono via `fetch` e renderização dos dados.
-- **JSON:** fonte editável de informações sobre trajetória, habilidades e idiomas.
+- HTML semântico e CSS responsivo, sem dependências externas.
+- JavaScript para carregar e renderizar dados a partir de um arquivo JSON.
+- Git e GitHub para versionamento.
 
 ## Executar localmente
 
-Como a página carrega JSON por HTTP, utilize um servidor local em vez de abrir diretamente o arquivo HTML. Na pasta do repositório, uma opção com Python 3 instalado é:
+A página utiliza `fetch` para carregar o conteúdo. Abra a pasta do projeto e execute um servidor HTTP local, por exemplo:
 
 ```bash
 python -m http.server 8000
@@ -21,24 +20,14 @@ Acesse `http://localhost:8000`. Também é possível utilizar uma extensão de s
 
 ## Estrutura
 
-```text
-mapa-de-carreira/
-├── index.html
-├── README.md
-├── curriculo.pdf
-└── assets/
-    ├── data/
-    │   └── carreira.json
-    ├── js/
-    │   └── carreira-json.js
-    ├── css/
-    │   └── bootstrap-*.css
-    └── images/
-        └── profile.png.jpeg
-```
+- `index.html`: estrutura semântica, navegação e seções.
+- `assets/css/portfolio.css`: identidade visual e adaptação a diferentes telas.
+- `assets/data/carreira.json`: informações de perfil, projetos, formação, trajetória e competências.
+- `assets/js/carreira-json.js`: renderização dinâmica do conteúdo.
+- `assets/images/profile.png.jpeg`: retrato do perfil.
 
 ## Manutenção
 
-Atualize `assets/data/carreira.json` para adequar os textos ao planejamento de carreira. O conteúdo representa uma trajetória planejada e deve ser mantido consistente com a experiência profissional e acadêmica efetivamente concluída.
+Atualize o arquivo JSON quando houver novas experiências, projetos ou qualificações verificadas. O portfólio diferencia formação em andamento e concluída, projetos acadêmicos e objetivos de carreira sem apresentar planos futuros como cargos exercidos.
 
-Revise os dados de contato e o currículo antes de distribuir ou reutilizar o projeto. Esta revisão documenta a estrutura técnica; não altera os dados do perfil nem valida o conteúdo do PDF.
+O link anterior de currículo PDF não está na página atual. Revise o documento, as datas e os dados de contato antes de voltar a disponibilizá-lo.

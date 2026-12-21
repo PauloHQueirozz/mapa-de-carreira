@@ -1,83 +1,170 @@
 {
   "profile": {
-    "name": "Paulo Henrique Queiroz Vieira",
-    "headline": "Engenheiro de Soluções Cloud & Automação",
-    "summary": "Profissional de tecnologia com sólida formação em infraestrutura de nuvem e automação de processos. Alumnus do programa AWS re/Start na Escola da Nuvem, com 270 horas de treinamento técnico especializado. Experiência prática no desenvolvimento de aplicações com a stack HTML, CSS, JavaScript e Java, além da prototipagem de interfaces no Figma e criação de fluxos inteligentes com condicionais e loops no Microsoft Power Automate. Participante ativo da Sprint Turbo no Instituto PROA, com forte vivência em metodologias ágeis e entregas sob pressão.",
+    "name": "Paulo Queiroz",
+    "headline": "Estudante de Análise e Desenvolvimento de Sistemas",
+    "summary": "Estou construindo minha carreira em tecnologia por meio de estudos e projetos práticos, com interesse em Cloud Computing, DevOps, Infraestrutura e Engenharia de Dados. Minha experiência em rotinas administrativas e de comércio exterior reforçou meu interesse pela qualidade dos dados e pela automação de processos.",
     "photo": "assets/images/profile.png.jpeg",
-    "cvLink": "curriculo.pdf",
+    "interests": [
+      "Cloud Computing",
+      "DevOps",
+      "Dados",
+      "Infraestrutura",
+      "Banco de Dados"
+    ],
     "contacts": [
-      { "type": "LinkedIn", "url": "https://linkedin.com/in/paulohqueiroz" },
-      { "type": "GitHub", "url": "https://github.com/PauloHQueirozz" },
-      { "type": "E-mail", "url": "mailto:contatopaulohqueiroz@gmail.com" }
+      {
+        "name": "LinkedIn",
+        "url": "https://www.linkedin.com/in/paulohqueiroz/"
+      },
+      {
+        "name": "GitHub",
+        "url": "https://github.com/PauloHQueirozz"
+      }
     ]
   },
-  "careerSteps": [
+  "projects": [
     {
-      "title": "Momento Atual: Engenheiro de Soluções Cloud & Automação Júnior",
-      "description": "Ponto de partida focado na consolidação da infraestrutura em nuvem AWS (270h Escola da Nuvem) e desenvolvimento backend em Java. Atuação direta na construção de APIs seguras e na criação de fluxos de hiperautomação inteligente com condicionais e loops no Power Automate para otimização de processos corporativos.",
-      "softSkills": ["Resolução de problemas sob pressão", "Aprendizado ágil", "Visão sistêmica", "Trabalho em equipe"],
-      "roadmap": ["AWS Services (EC2, S3, IAM)", "Java Core & APIs", "Power Automate", "Git & GitHub"]
+      "title": "Oscar SQL Data Analysis",
+      "category": "Dados",
+      "status": "Projeto acadêmico",
+      "description": "Consultas para explorar dados de premiações do cinema, incluindo filtros, agrupamentos, agregações e indicadores. A base histórica completa não está no repositório.",
+      "technologies": [
+        "MySQL",
+        "SQL",
+        "Análise de dados"
+      ],
+      "url": "https://github.com/PauloHQueirozz/instituto-proa-E-o-Oscar-vai-para"
     },
     {
-      "title": "Próximos Anos: Arquiteto de Nuvem & Engenheiro de IA Generativa",
-      "description": "Evolução para o desenho e sustentação de ecossistemas complexos na nuvem, integrando modelos de Inteligência Artificial (LLMs) diretamente no backend Java. Responsável por arquitetar soluções escaláveis, seguras e automatizadas que usam IA para tomada de decisões operacionais eficientes.",
-      "softSkills": ["Pensamento analítico", "Adaptabilidade tecnológica", "Comunicação técnica assertiva"],
-      "roadmap": ["AWS Advanced Architecture", "Integração de LLMs", "Java Spring Boot", "Security & IAM"]
+      "title": "Hotel Nebula",
+      "category": "Banco de dados",
+      "status": "Projeto acadêmico",
+      "description": "Modelagem relacional de operações hoteleiras, com tabelas, relacionamentos e consultas sobre reservas, pagamentos e avaliações.",
+      "technologies": [
+        "MySQL",
+        "Modelagem relacional",
+        "SQL"
+      ],
+      "url": "https://github.com/PauloHQueirozz/instituto-proa-hotel-nebula"
     },
     {
-      "title": "Futuro Médio Prazo: Especialista em IA e UX Conversacional (AI UX Designer)",
-      "description": "Profissão em alta fusão que une o poder técnico de Cloud/Backend ao design estratégico do Figma. Foco total em projetar a experiência de produtos digitais hiperautomatizados, garantindo que as jornadas mediadas por Inteligência Artificial sejam fluidas, intuitivas e centradas no usuário.",
-      "softSkills": ["Design Thinking", "Empatia com o usuário", "Colaboração multifuncional"],
-      "roadmap": ["Advanced Figma", "Prototipagem de IA", "Design Systems", "UX Research"]
+      "title": "Hotel Terabithia",
+      "category": "Programação",
+      "status": "Projeto acadêmico",
+      "description": "Simulação de gestão hoteleira em terminal, organizada em módulos de reservas, hóspedes, eventos e relatórios operacionais.",
+      "technologies": [
+        "Python",
+        "Lógica de programação",
+        "Modularização"
+      ],
+      "url": "https://github.com/PauloHQueirozz/instituto-proa-hotel-terabithia"
     },
     {
-      "title": "Futuro Longo Prazo: Gerente de Engenharia de Plataformas & Hiperautomação",
-      "description": "Cargo de liderança técnica responsável por gerenciar times multidisciplinares de Cloud, Devs e Designers. Foco em construir plataformas internas que automatizam 100% da esteira de produção e infraestrutura de grandes empresas, aplicando metodologias ágeis de alta intensidade baseadas no modelo Sprint Turbo.",
-      "softSkills": ["Liderança técnica", "Gestão de tempo e escopo", "Tomada de decisão rápida"],
-      "roadmap": ["Platform Engineering", "Scrum Master / Agile", "FinOps (Controle de Custos Cloud)", "Governance"]
+      "title": "RepForge",
+      "category": "Desenvolvimento web",
+      "status": "Projeto pessoal · protótipo",
+      "description": "Aplicação web para organização de fichas de treino, registro de cargas e histórico. Os dados são armazenados localmente no navegador.",
+      "technologies": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "Tailwind CSS"
+      ],
+      "url": "https://github.com/PauloHQueirozz/repforge"
     },
     {
-      "title": "Cargo de Alto Escalão: Diretor Global de Tecnologia e Inovação em Nuvem (CTO)",
-      "description": "Posição executiva máxima de tecnologia. Responsável por ditar a estratégia global de inovação, arquitetura de nuvem e transformação digital da companhia. Alinhamento direto entre soluções técnicas de ponta (IA, Cloud, Automação) e as metas macro de crescimento do negócio.",
-      "softSkills": ["Visão de negócios global", "Liderança inspiradora", "Gestão de crises", "Negociação"],
-      "roadmap": ["Estratégia Corporativa", "Cloud Governance Global", "Inovação Disruptiva", "Mentoria de Lideranças"]
+      "title": "Recanto Cerimonial",
+      "category": "Design e colaboração",
+      "status": "Projeto acadêmico em equipe",
+      "description": "Desafio de identidade visual, prototipação e presença digital realizado no Instituto PROA. Minha contribuição foi na frente de design e UI/UX, em colaboração com a equipe de desenvolvimento.",
+      "technologies": [
+        "Figma",
+        "Canva",
+        "UI/UX",
+        "Trabalho em equipe"
+      ],
+      "url": "https://github.com/PauloHQueirozz/PROA-SprintTurbo"
+    }
+  ],
+  "experience": [
+    {
+      "meta": "Experiência atual",
+      "title": "Jovem Aprendiz — Excellence Comercial",
+      "description": "Apoio à equipe de comércio exterior no cadastro e conferência de informações de produtos, controle de planilhas, organização de documentos e acompanhamento de divergências."
+    },
+    {
+      "meta": "Experiência anterior",
+      "title": "Jovem Aprendiz — Atlas Copco",
+      "description": "Apoio a rotinas administrativas da área de SHEQ, organização de documentos, acompanhamento de prazos e manutenção de controles em planilhas e sistemas internos."
+    }
+  ],
+  "education": [
+    {
+      "meta": "Em andamento",
+      "title": "Análise e Desenvolvimento de Sistemas — Uniube",
+      "description": "Formação de nível superior com foco em desenvolvimento de sistemas, programação, interfaces e fundamentos de tecnologia."
+    },
+    {
+      "meta": "Concluído em 2026",
+      "title": "ProProfissão — Instituto PROA",
+      "description": "Formação profissional em desenvolvimento de sistemas, metodologias ágeis e trabalho em equipe. Participação no projeto integrador Aroê e na Sprint Turbo."
+    }
+  ],
+  "roadmap": [
+    {
+      "title": "Graduação em Ciência da Computação",
+      "description": "Planejamento para iniciar em 2027, sujeito à confirmação de matrícula."
+    },
+    {
+      "title": "Cloud, infraestrutura e dados",
+      "description": "Aprofundar Linux, redes, SQL, Python e fundamentos de computação em nuvem."
+    },
+    {
+      "title": "DevOps e automação",
+      "description": "Evoluir de forma prática em controle de versão, automação e organização de ambientes."
     }
   ],
   "skillGroups": [
     {
-      "category": "Cloud & Infraestrutura",
+      "category": "Infraestrutura e cloud",
+      "description": "Áreas em que venho consolidando os fundamentos.",
       "skills": [
-        { "name": "AWS Cloud Core", "level": 90 },
-        { "name": "IAM & Segurança", "level": 85 },
-        { "name": "Sistemas Operacionais (Linux/Windows)", "level": 80 }
+        "Linux",
+        "Redes",
+        "Cloud Computing",
+        "Segurança"
       ]
     },
     {
-      "category": "Desenvolvimento & Automação",
+      "category": "Dados e programação",
+      "description": "Tecnologias exploradas em exercícios e projetos.",
       "skills": [
-        { "name": "Java & POO", "level": 80 },
-        { "name": "Microsoft Power Automate", "level": 85 },
-        { "name": "HTML5 / CSS3 / JavaScript", "level": 90 }
+        "Python",
+        "SQL",
+        "MySQL",
+        "Git",
+        "Lógica de programação"
       ]
     },
     {
-      "category": "Design de Interface",
+      "category": "Desenvolvimento web",
+      "description": "Conhecimentos adquiridos por prática e formação.",
       "skills": [
-        { "name": "Figma (UI/UX)", "level": 85 },
-        { "name": "Prototipagem de Alta Fidelidade", "level": 80 }
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "React",
+        "TypeScript",
+        "Figma"
       ]
     }
   ],
   "otherSkills": [
-    "Metodologias Ágeis",
-    "Scrum",
-    "Lógica de Programação",
-    "Git & GitHub",
-    "FinOps",
-    "Design Thinking"
-  ],
-  "languages": [
-    { "name": "Português", "level": "Nativo" },
-    { "name": "Inglês", "level": "Técnico Avançado" }
+    "Comunicação",
+    "Trabalho em equipe",
+    "Organização",
+    "Aprendizado contínuo",
+    "Resolução de problemas",
+    "Metodologias ágeis"
   ]
 }
